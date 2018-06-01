@@ -1,1 +1,7 @@
-Routes go here
+## Frontend Routes
+* /login
+* /login
+* /login
+* /login
+***
+## API Endpoints
