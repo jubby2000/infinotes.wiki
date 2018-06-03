@@ -42,11 +42,13 @@
     users: {
       1: {
         id: 1,
-        username: "mrs_fox"
+        username: "mrs_fox",
+        notebook_ids : [2]
       },
       2: {
         id: 2,
-        username: "guest"
+        username: "guest",
+        notebook_ids : [1]
       }
     },
     tags: {
