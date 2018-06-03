@@ -1,4 +1,4 @@
-Welcome to the infinote wiki!
+Welcome to the Infinote wiki!
 
 # Infinote Proposal
 
