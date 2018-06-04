@@ -1,65 +1,95 @@
 ## Functional Component Hierarchy
 
-* Root
-  * App
-    * Side Navbar
-    * Top Navbar
-    * Notes list container
-    * Note container
+* `Root`
+  * `App`
+    * `SideNav`
+    * `MainPage`
 
 ![Notes page](https://github.com/jubby2000/infinote/blob/master/mocks/wireframes/Notes.png)
 
-## Side Navbar
+## SideNav
 
-* Side Navbar
+* `SideNav`
+  * State: `ui[:fullscreen]`
   * Components:
-    * New note button
-    * Notes button
-    * Notebook button
-    * Tags button
+    * `NewNoteButton`
+    * `NotesButton`
+      * State: `ui[:panel_expanded]`
+    * `NotebooksButton`
+      * State: `ui[:panel_expanded]`
+    * `TagsButton`
+      * State: `ui[:panel_expanded]`
+    * `SessionButton`
+      * State: `session`
 
-## Top Navbar
+## TopNav
+* `TopNav`
+  * Components: 
+    * `NoteActionsList`
+      * State: `notes[:id]`
+      * `NoteActionItem`
+    * `AppActionList`
+      * State: `ui[:fullscreen]`
+      * `AppActionItem`
 
-* Top Navbar
-  * Tag list
-    * Tag list item
-  * Text format list
-    * Text format list item
-  * Full screen button
+## NotesList
+* `NotesListContainer`
+  * Route: `/#/notes`, `/#/notebooks/:id/notes`, `/#/tags/:id/notes`
+  * State: `notes`, `notebooks[:id]`, `tags[:id]`
+  * Components:
+    * `NoteListItems`
+      * State: `notes[:id]`
+      * `NoteTitle`
+      * `LastEdited`
+      * `NoteBodySnippet`
+      * `NoteHoverActionsList`
+        * `NoteHoverActionItem`
 
-## Notes List Container
-* Notes List Container
-  * Note list items
-    * Note title
-    * Last edited
-    * Note body snippet
-    * Note hover actions
-
-## Note Container
-* Note container
-  * Note title
-  * Note body
+## Notes
+* `NoteContainer`
+  * Route: `/#/notes/:id`
+  * State: `notes[:id]`
+  * Components:
+    * `TagList`
+      * State: `notes[:tag_ids]`, `tags[:id]`
+      * `TagListItem`
+    * `TextFormatList`
+      * `TextFormatListItem`
+    * `FullScreenButton`
+      * State: `ui[:full_screen]`
+    * `NoteTitle`
+    * `NoteBody`
 
 ## Notebooks
-* Notebook list container
-  * Notebook list header
-    * Notebook title
-    * Add notebook button
-  * Notebook list items
-    * Notebook name
-    * Total notes
-    * Notebook hover actions
+* `NotebookListContainer`
+  * Route: `/#/notebooks`
+  * State: `ui[:panel_expanded]`, `notebooks`
+  * Components:
+    * `NotebookListHeader`
+      * `NotebookListTitle`
+      * `AddNotebookButton`
+    * `NotebookList`
+      * State: `notebooks[:id]`
+      * `NotebookListItems`
+        * `NotebookTitle`
+        * `TotalNotes`
+          * State: `notebooks[:id][:note_ids]`
+        * `NotebookHoverActions`
 
 ![Notebooks page](https://github.com/jubby2000/infinote/blob/master/mocks/wireframes/Notebooks.png)
 
 ## Tags
-* Tag list container
-  * Tag list header
-    * Tag title
-    * Add tag button
-    * Search tags field
-  * Tag list item
-    * Tag first letter
-    * Tag name
-      * Tag name hover actions
+* `TagListContainer`
+  * Route: `/#/tags`
+  * State: `ui[:panel_expanded]`, `tags`
+  * Components:
+    * `TagListHeader`
+      * `TagListTitle`
+      * `AddTagButton`
+      * `SearchTagsField`
+    * `TagListIndex`  
+      * `TagListItem`
+        * `TagFirstLetter`
+        * `TagName`
+          * `TagHoverActions`
 ![Tags page](https://github.com/jubby2000/infinote/blob/master/mocks/wireframes/Tags.png)
