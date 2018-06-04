@@ -21,9 +21,9 @@
 ## Top Navbar
 
 * Top Navbar
-  * Tag list container
+  * Tag list
     * Tag list item
-  * Text format list container
+  * Text format list
     * Text format list item
   * Full screen button
 
@@ -37,8 +37,8 @@
 
 ## Note Container
 * Note container
-  * Note title container
-  * Note body container
+  * Note title
+  * Note body
 
 ## Notebooks
 * Notebook list container
@@ -58,7 +58,7 @@
     * Tag title
     * Add tag button
     * Search tags field
-  * Tag list item container
+  * Tag list item
     * Tag first letter
     * Tag name
       * Tag name hover actions
