@@ -4,8 +4,6 @@
 * `/notes`
 * `/notes/:noteId`
 * `/notebook/:notebookId/notes`
-* `/notebook/:notebookId/notes`
-* `/tag/:tagId/notes`
 * `/tag/:tagId/notes`
 ***
 ## API Endpoints
