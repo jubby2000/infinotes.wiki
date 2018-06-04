@@ -34,7 +34,7 @@
 
 ## NotesList
 * `NotesListContainer`
-  * Route: `/#/notes`, `/#/notebooks/:id/notes`, `/#/tags/:id/notes`
+  * Route: `/#/notes`, `/#/notebooks/:notebookId/notes`, `/#/tags/:tagId/notes`
   * State: `notes`, `notebooks[:id]`, `tags[:id]`
   * Components:
     * `NoteListItems`
@@ -47,7 +47,7 @@
 
 ## Notes
 * `NoteContainer`
-  * Route: `/#/notes/:id`
+  * Route: `/#/notes/:noteId`
   * State: `notes[:id]`
   * Components:
     * `TagList`
