@@ -1,8 +1,8 @@
-### 1. New account creation, login, and guest/demo login (5/7/2018, 2 days)
+### 1. Hosting on Heroku (5/6/2018, 0.5 days)
+### 2. New account creation, login, and guest/demo login (5/7/2018, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * User can't use any features without logging in
-### 2. Hosting on Heroku (5/7/2018)
 ### 3. Notebooks (5/9/2018, 2 days)
 * Users can create notebooks
 * Users can edit notebook titles
@@ -33,7 +33,7 @@ _For 4-7, the following criteria also applies:_
 + _Adequate and appropriate seeds to demonstrate the feature_
 
 ***
-
-+ Bonus: Reminders
-+ Bonus: Search
-+ Bonus: Auto save
+### Bonus
++ Reminders
++ Search
++ Auto save
