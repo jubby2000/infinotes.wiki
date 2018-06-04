@@ -24,7 +24,7 @@
 * Rich text formatting is displayed conditionally when text field is active
 ### 7. A production README (5/15/2018, 0.5 day)
 
-_For 4-7, the following criteria applies:_
+_For 4-7, the following criteria also applies:_
 
 + _Adequate styling_
 
