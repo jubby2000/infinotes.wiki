@@ -20,6 +20,7 @@
 ### `notebooks`
 * `GET /api/notebooks` - returns all notebooks (filtered by `params`)
 * `GET /api/notebooks/:id` - returns a notebook
+* `GET /api/notebooks/:id/notes` - returns a notebook's notes
 * `POST /api/notebooks` - creates a notebook
 * `PATCH /api/notebooks/:id` - edit a notebook
 * `DELETE /api/notebooks/:id` - remove a notebook
