@@ -1,9 +1,9 @@
-Welcome to the Infinote wiki!
+Welcome to the Infinotes wiki!
 
-# Infinote Proposal
+# Infinotes Proposal
 
-+ [MVP List](https://github.com/jubby2000/infinote/wiki/MVP-List)
-+ [Sample State](https://github.com/jubby2000/infinote/wiki/Sample-State)
-+ [Database Schema](https://github.com/jubby2000/infinote/wiki/Database-Schema)
-+ [Component Hierarchy and Wireframes](https://github.com/jubby2000/infinote/wiki/Component-Hierarchy-with-Wireframes)
-+ [Routes](https://github.com/jubby2000/infinote/wiki/Routes)
++ [MVP List](https://github.com/jubby2000/infinotes/wiki/MVP-List)
++ [Sample State](https://github.com/jubby2000/infinotes/wiki/Sample-State)
++ [Database Schema](https://github.com/jubby2000/infinotes/wiki/Database-Schema)
++ [Component Hierarchy and Wireframes](https://github.com/jubby2000/infinotes/wiki/Component-Hierarchy-with-Wireframes)
++ [Routes](https://github.com/jubby2000/infinotes/wiki/Routes)
