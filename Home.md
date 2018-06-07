@@ -1,5 +1,7 @@
 Welcome to the Infinotes wiki!
 
+https://infinotes.herokuapp.com/
+
 # Infinotes Proposal
 
 + [MVP List](https://github.com/jubby2000/infinotes/wiki/MVP-List)
